@@ -1,0 +1,15 @@
+.secrets.local.json
+.env
+.env.*
+node_modules/
+dist/
+build/
+*.spec
+__pycache__/
+.wrangler/
+*.log
+*.tsbuildinfo
+*.bak
+*.bak.*
+pc-tool/.desktop_profile/
+pc-tool/wake_config.json

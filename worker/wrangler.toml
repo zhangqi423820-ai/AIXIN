@@ -1,0 +1,23 @@
+name = "aixin-community"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aixin-community-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[durable_objects.bindings]]
+name = "CHAT_ROOM"
+class_name = "ChatRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatRoom"]
+
+[vars]
+MAX_BOT_TURNS = "3"
+# 强烈建议用 `wrangler secret put` 设置以下三个密钥，不要明文提交到公开仓库：
+# wrangler secret put OWNER_TOKEN
+# wrangler secret put AGENT_A_TOKEN
+# wrangler secret put AGENT_B_TOKEN
